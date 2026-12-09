@@ -123,7 +123,7 @@ gb := proc(n,m)   # explicit expression
     g1 :=  mul(
              (x[1]-alpha[1,r])^max(m[r]-add(nu[tt],tt=2..n),0),
            r=1..k);
-    g2 :=  mul(x[i]-L[i]^nu[i],i=2..n);
+    g2 :=  mul((x[i]-L[i])^nu[i],i=2..n);
     G := [op(G), [nu,g1*g2]];
   od;
   return G,Lv;
